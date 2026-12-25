@@ -170,3 +170,4 @@ flowchart LR
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6a00,50:302b63,100:0f0c29&height=130&section=footer&text=Let%27s%20build%20something&fontSize=26&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer"/>
 
 </div>
+
