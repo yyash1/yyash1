@@ -21,7 +21,7 @@ Java Full Stack Developer building secure, scalable backends and clean React int
 
 ```yaml
 name: Yash Dharmik
-location: Nagpur, India
+location: Pune, India
 role: Java Full Stack Developer @ Tech Solution
 building: ExamSphere (online exams and virtual classrooms)
 domains: [EdTech, Banking, E-Governance]
