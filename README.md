@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Yash Dharmik, Java Full Stack Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=FF8C00&center=true&vCenter=true&width=760&lines=Spring+Boot+%7C+Microservices+%7C+React.js;Securing+APIs+with+OAuth+and+JWT;Open+to+new+opportunities" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=FF8C00&center=true&vCenter=true&width=760&lines=Spring+Boot+%7C+Microservices+%7C+React.js;Securing+APIs+with+Spring+Security%2C+OAuth+and+JWT;Migrating+Struts+to+Spring+Boot+%2B+React;Tuning+SQL+queries+and+REST+APIs;Open+to+new+opportunities+and+freelance+work" alt="Typing intro"/>
 
 <p>
   <a href="https://www.linkedin.com/in/yash-dharmik1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -62,9 +62,13 @@ status: Open to opportunities
 
 <div align="center">
 
-<img src="./assets/comp0.svg" width="405" alt="Backend Engineering: Java, J2EE. Spring Boot, Spring MVC. Microservices Architecture. RESTful API Development. Hibernate ORM"/>
-<img src="./assets/comp1.svg" width="405" alt="Security and Data: Spring Security. JWT and OAuth. PCI DSS Compliance. SQL and PL/SQL. Query Optimization"/>
-<img src="./assets/comp2.svg" width="405" alt="Delivery and Design: Full Stack Development. Legacy Modernization. Agile Methodology. SOLID Principles. CI/CD, Git, AWS, Linux"/>
+| Backend Engineering | Security and Data | Delivery and Design |
+|:---:|:---:|:---:|
+| Java, J2EE | Spring Security | Full Stack Development |
+| Spring Boot, Spring MVC | JWT and OAuth | Legacy Modernization |
+| Microservices Architecture | PCI DSS Compliance | Agile Methodology |
+| RESTful API Development | SQL and PL/SQL | SOLID Principles |
+| Hibernate ORM | Query Optimization | CI/CD, Git, AWS, Linux |
 
 </div>
 
@@ -86,38 +90,73 @@ flowchart LR
 
 ## 💼 Experience
 
-<div align="center">
-
-<img src="./assets/exp1.svg" width="405" alt="Java Full Stack Developer: Struts to Spring Boot and React migration. API performance and backend architecture"/>
-<img src="./assets/exp2.svg" width="405" alt="Software Engineer Intern: Banking and e-governance APIs. Core banking integration, SQL Server tuning"/>
-
-</div>
+| When | Role | Highlights |
+|---|---|---|
+| **Jul 2025 – Present** | Java Full Stack Developer, **Tech Solution** | Struts → Spring Boot + React migration, API performance, backend architecture |
+| **Aug 2024 – Mar 2025** | Software Engineer Intern, **Maximus Infoware** | Banking and e-governance APIs, core banking integration, SQL Server tuning |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Professional Projects
 
-<div align="center">
+<table>
+<tr>
+<td>
+<h3 align="center">💸 IMPS Payment Service</h3>
+<p align="center"><sub><b>Maximus Infoware · Banking</b></sub></p>
+<p>Backend services for instant, round-the-clock money transfers.</p>
+<ul><li>Designed and implemented REST APIs for IMPS transactions</li><li>Secured with OAuth, JWT and data encryption to PCI DSS standards</li><li>Deployed through a CI/CD pipeline on AWS</li></ul>
+<p align="center"><code>Java</code> <code>Spring Boot</code> <code>OAuth</code> <code>AWS</code></p>
+</td>
+</tr>
+</table>
 
-<img src="./assets/project0.svg" width="405" alt="IMPS Payment Service: Designed and implemented REST APIs for IMPS transactions. Secured with OAuth, JWT and data encryption to PCI DSS standards. Deployed through a CI/CD pipeline on AWS"/>
-<img src="./assets/project1.svg" width="405" alt="ExamSphere: Migrating Struts modules to Spring Boot and React.js. Enhancing REST API performance and backend architecture. Building responsive, interactive React dashboards"/>
-<img src="./assets/project2.svg" width="405" alt="E-Governance Backend: Built and maintained RESTful APIs. Applied Spring Security for protected access. Managed persistence with Hibernate"/>
-<img src="./assets/project3.svg" width="405" alt="Core Banking Integration: Integrated backend services with core banking. Improved SQL Server queries. Strengthened performance through cleaner API design"/>
+<table>
+<tr>
+<td>
+<h3 align="center">🎓 ExamSphere</h3>
+<p align="center"><sub><b>Tech Solution · EdTech (project alias)</b></sub></p>
+<p>Online examination and virtual classroom platform.</p>
+<ul><li>Migrating Struts modules to Spring Boot and React.js</li><li>Enhancing REST API performance and backend architecture</li><li>Building responsive, interactive React dashboards</li></ul>
+<p align="center"><code>Spring Boot</code> <code>React.js</code> <code>REST</code> <code>Migration</code></p>
+</td>
+</tr>
+</table>
 
-</div>
+<table>
+<tr>
+<td>
+<h3 align="center">🏛️ E-Governance Backend</h3>
+<p align="center"><sub><b>Maximus Infoware · Public Sector</b></sub></p>
+<p>Secure backend services for e-governance applications.</p>
+<ul><li>Built and maintained RESTful APIs</li><li>Applied Spring Security for protected access</li><li>Managed persistence with Hibernate</li></ul>
+<p align="center"><code>Spring Boot</code> <code>Spring Security</code> <code>Hibernate</code></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+<h3 align="center">🔗 Core Banking Integration</h3>
+<p align="center"><sub><b>Maximus Infoware · Banking</b></sub></p>
+<p>Service layer connecting backend applications with core banking systems.</p>
+<ul><li>Integrated backend services with core banking</li><li>Improved SQL Server queries</li><li>Strengthened performance through cleaner API design</li></ul>
+<p align="center"><code>REST</code> <code>SQL Server</code> <code>Java</code></p>
+</td>
+</tr>
+</table>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Engineering Roadmap: Building Next
 
-<div align="center">
-
-<img src="./assets/next0.svg" width="405" alt="Payment Gateway: Idempotency, ledger design, transaction safety"/>
-<img src="./assets/next1.svg" width="405" alt="E-Commerce Microservices: API gateway, service discovery, Saga pattern"/>
-<img src="./assets/next2.svg" width="405" alt="Real-Time Notification System: Event-driven design, WebSockets, retries"/>
-<img src="./assets/next3.svg" width="405" alt="Distributed Rate Limiter: System design, concurrency, scalability"/>
-
-</div>
+| Project | What it will demonstrate | Planned stack | Status |
+|:---|:---|:---|:---:|
+| 🏦 **Payment Gateway** | Idempotency, ledger design, transaction safety | Spring Boot, Kafka, SQL | 🟡 Planned |
+| 🛒 **E-Commerce Microservices** | API gateway, service discovery, Saga pattern | Spring Cloud, Docker | 🟡 Planned |
+| 🔔 **Real-Time Notification System** | Event-driven design, WebSockets, retries | Kafka, Redis, React | 🟡 Planned |
+| 🚦 **Distributed Rate Limiter** | System design, concurrency, scalability | Java, Redis, Kubernetes | 🟡 Planned |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
